@@ -1,0 +1,11 @@
+# Compiled bytecode
+*.class
+build/
+Decision Tree/out/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store

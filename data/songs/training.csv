@@ -1,0 +1,13 @@
+genre,tempo,hasVocals,isPopular
+Pop,Fast,Yes,Yes
+Pop,Fast,No,Yes
+Pop,Slow,Yes,Yes
+Pop,Slow,No,Yes
+Rock,Fast,Yes,Yes
+Rock,Fast,No,Yes
+Rock,Slow,Yes,No
+Rock,Slow,No,No
+Jazz,Fast,Yes,No
+Jazz,Fast,No,No
+Jazz,Slow,Yes,No
+Jazz,Slow,No,No
